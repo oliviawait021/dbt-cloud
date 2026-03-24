@@ -1,0 +1,13 @@
+.DS_Store
+.hidden/
+_admin/
+566/
+target/
+dbt_packages/
+logs/
+.vscode
+analyses_sol/
+models_sol/
+models_orig/
+tests_sol/
+*_sol.*

@@ -1,0 +1,10 @@
+models:
+  - name: stg_adventure_db__customers
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+      - name: first_name
+        data_tests:
+          - not_null
