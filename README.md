@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/zhULwTKz)
 # Hands-On Lab: DataOps with dbt Cloud
 
 The dbt adventure continues! This lab will build on the foundation we started in the previous assignment, focusing on some of the more advanced capabilities of dbt. In particular, we'll be exploring how dbt's functionality can support true _DataOps_, which allows a data team to provide and maintain reliable, trustworthy data assets. This is, in many ways, the pinnacle of the modern data platform, and it's something that we've been building toward throughout the semester.
