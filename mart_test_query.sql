@@ -1,6 +1,6 @@
 -- Use the queries below to verify mart_customer_orders logic
 -- 1. Row count & grain: exactly one row per customer, no nulls on PK
-use database your_db;
+use database lion_db;
 use schema dbt_dev;
 select
     count(*)                                    as total_rows,

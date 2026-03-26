@@ -400,7 +400,7 @@ wheels = [
 ]
 
 [[package]]
-name = "is-566-09-dbt-1"
+name = "is-566-10-dbt-cloud"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
