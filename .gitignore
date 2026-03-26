@@ -11,3 +11,4 @@ models_sol/
 models_orig/
 tests_sol/
 *_sol.*
+dbt_internal_packages/
