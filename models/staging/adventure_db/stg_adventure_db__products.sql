@@ -41,3 +41,4 @@ renamed as (
 )
 
 select * from renamed
+where sell_end_date is null

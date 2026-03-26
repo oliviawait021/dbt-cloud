@@ -30,3 +30,6 @@ renamed as (
 )
 
 select * from renamed
+where product_id in (
+    select product_id from {{ ref('stg_adventure_db__products') }}
+)

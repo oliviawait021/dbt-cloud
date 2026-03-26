@@ -8,3 +8,57 @@ models:
       - name: first_name
         data_tests:
           - not_null
+
+  - name: stg_ecom__email_campaigns
+    columns:
+      - name: customer_id
+        data_tests:
+          - relationships:
+              to: ref('stg_adventure_db__customers')
+              field: customer_id
+      - name: order_id
+        data_tests:
+          - relationships:
+              to: ref('stg_ecom__sales_orders')
+              field: sales_order_id
+      - name: event_id
+        data_tests:
+          - unique
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              values: ['email_opened', 'add_to_cart', 'conversion', 'email_clicked']
+
+  - name: stg_ecom__sales_orders
+    columns:
+      - name: sales_order_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_adventure_db__products
+    columns:
+      - name: product_id
+        data_tests:
+          - unique
+          - not_null
+
+  - name: stg_adventure_db__product_vendors
+    columns:
+      - name: product_id
+        data_tests:
+          - relationships:
+              to: ref('stg_adventure_db__products')
+              field: product_id
+      - name: vendor_id
+        data_tests:
+          - relationships:
+              to: ref('stg_adventure_db__vendors')
+              field: vendor_id
+
+  - name: mart_customer_orders
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
