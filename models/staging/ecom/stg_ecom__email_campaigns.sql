@@ -50,6 +50,21 @@ deduped as (
 
 ),
 
+single_conversion as (
+
+    select *
+    from deduped
+    where event_type != 'conversion'
+
+    union all
+
+    select *
+    from deduped
+    where event_type = 'conversion'
+    QUALIFY ROW_NUMBER() OVER (PARTITION BY order_id ORDER BY event_date) = 1
+
+),
+
 final as (
 
     select
@@ -74,7 +89,7 @@ final as (
         case
             when order_id is null then 0 else 1
         end as is_converted
-    from deduped
+    from single_conversion
 
 )
 

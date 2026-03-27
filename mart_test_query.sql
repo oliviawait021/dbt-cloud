@@ -45,6 +45,6 @@ group by 1, 2
 order by category_spend desc;
 -- ✓ The first row's product_category should match top_product_category in the mart
 
-
+--tiny edit
 -- Use this final general query for your screenshot for 1.4:
 select * from mart_customer_orders order by customer_id limit 10;
