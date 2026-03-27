@@ -17,3 +17,8 @@ sources:
       - name: email_campaign_raw
       - name: purchase_order_raw
       - name: sales_order_raw
+  - name: new_mktg
+    database: is566
+    schema: "{{ 'new_mktg_dev' if target.name == 'dev' else 'new_mktg_prod' }}"
+    tables:
+      - name: email_mktg_raw
